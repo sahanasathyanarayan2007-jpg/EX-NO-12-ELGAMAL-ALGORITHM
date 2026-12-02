@@ -76,8 +76,8 @@ int main()
 
 
 ## Output:
-
 ![Uploading image.png…]()
+
 
 ## Result:
 The program is executed successfully.
